@@ -1,0 +1,29 @@
+# Entorno virtual
+venv/
+.venv/
+env/
+
+# Archivos temporales de Word/Excel
+~$*
+*.tmp
+*.swp
+*.swo
+
+# Caché de Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# IDEs
+.vscode/
+.idea/
+*.sublime-*
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Imágenes grandes de simulación (descomentar si aplica)
+# sim/outputs/*.png
+# sim/outputs/*.csv
